@@ -231,9 +231,15 @@ export default function Home() {
             <motion.div 
               initial={{ scale: 0, rotate: -20 }}
               animate={{ scale: 1, rotate: 0 }}
-              className={`h-10 w-10 md:h-12 md:w-12 rounded-full border-2 overflow-hidden shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] transition-all ${isDark ? 'border-white shadow-[3px_3px_0px_0px_rgba(255,255,255,0.2)]' : 'border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]'}`}
+              className={`h-10 w-10 md:h-12 md:w-12 rounded-full border-2 overflow-hidden shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] transition-all relative ${isDark ? 'border-white shadow-[3px_3px_0px_0px_rgba(255,255,255,0.2)]' : 'border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)]'}`}
             >
-              <img src="/pfp.jpg" alt="PFP" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" />
+              <Image 
+                src="/pfp.jpg" 
+                alt="PFP" 
+                fill 
+                className="object-cover grayscale hover:grayscale-0 transition-all duration-500" 
+                priority
+              />
             </motion.div>
             <motion.h1 
               initial={{ x: -20, opacity: 0 }}
@@ -406,11 +412,13 @@ export default function Home() {
             transition={{ delay: 0.3 }}
             className="flex justify-center w-full -mt-16 md:-mt-24 lg:-mt-32 relative z-10"
           >
-            <div className="max-w-xl w-full">
-              <img 
+            <div className="max-w-3xl w-full relative h-[450px] md:h-[800px]">
+              <Image 
                 src="/vedbat1.png" 
                 alt="Tactical Identity" 
-                className="w-full h-auto block grayscale hover:grayscale-0 transition-all duration-700 contrast-110"
+                fill
+                className="object-contain grayscale hover:grayscale-0 transition-all duration-700 contrast-110"
+                priority
               />
             </div>
           </motion.div>

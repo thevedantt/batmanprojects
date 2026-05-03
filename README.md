@@ -1,18 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VED PROJECTS // GOTHAM ARCHIVE
 
-## Getting Started
+A high-fidelity, tactical portfolio archive and system intelligence platform. Built with Next.js, Tailwind CSS, and Framer Motion to showcase AI systems, engineering operations, and digital architecture.
 
-First, run the development server:
+## Deployment Status: Production Ready
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Key Features:
+- **Tactical HUD Interface**: Cinematic hero section with identity blocks and HUD decorations.
+- **Featured Systems Grid**: Responsive 3-column archive of 21+ intelligent systems with direct GitHub access.
+- **Dynamic Identity**: Theme-aware identity file and tactical roles with smooth transitions.
+- **Optimized Assets**: Next/Image integration for high-performance visual delivery and responsive loading.
+
+## Tech Stack
+- **Framework**: Next.js 15 (App Router)
+- **Styling**: Tailwind CSS (Custom Tactical Theme)
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Typography**: Geist Mono & Geist Sans
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
