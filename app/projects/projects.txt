@@ -1,0 +1,255 @@
+GUSTOGO AI
+AI-Powered Food Commerce Intelligence Platform
+A full-stack food delivery ecosystem integrated with a domain-trained customer support LLM capable of handling conversational support, ordering workflows, intelligent pricing, and personalized customer assistance.
+CORE_CAPABILITIES
+•	LoRA fine-tuned customer support AI 
+•	Intelligent coupon & pricing workflows 
+•	Advanced cake customization engine 
+•	AI-assisted conversational support 
+TECH_ARCHITECTURE
+•	Flask 
+•	Python 
+•	PyTorch 
+•	Hugging Face Transformers 
+•	SQLite 
+________________________________________
+PULSEPOST
+Production-Grade Microblogging Infrastructure
+A scalable decoupled microblogging platform engineered with secure authentication, optimized relational media handling, and performance-focused REST architecture.
+CORE_CAPABILITIES
+•	Secure session authentication 
+•	Multi-image relational architecture 
+•	Query optimization pipelines 
+•	Responsive social feed rendering 
+TECH_ARCHITECTURE
+•	Next.js 
+•	Django REST Framework 
+•	PostgreSQL 
+•	TailwindCSS 
+•	SQLite 
+________________________________________
+RAG-AGENT
+Autonomous Multi-Tool AI Reasoning System
+An Agentic RAG backend implementing ReAct-style reasoning capable of orchestrating retrieval, finance, weather, and external knowledge tools through structured AI workflows.
+CORE_CAPABILITIES
+•	Autonomous tool orchestration 
+•	Multi-step reasoning workflows 
+•	Hybrid retrieval pipelines 
+•	Context-aware AI responses 
+TECH_ARCHITECTURE
+•	FastAPI 
+•	Python 
+•	FAISS 
+•	Gemini API 
+•	Tavily API 
+________________________________________
+NEUROPET
+Interactive AI Companion Experience
+An emotionally adaptive 3D AI companion that evolves through mood interactions, gamified progression, and real-time animated behaviors designed to support mindful digital experiences.
+CORE_CAPABILITIES
+•	Emotion-reactive AI companion 
+•	Real-time 3D interactions 
+•	Gamified progression system 
+•	Habit-based companion evolution 
+TECH_ARCHITECTURE
+•	Next.js 
+•	React Three Fiber 
+•	Three.js 
+•	Zustand 
+•	TailwindCSS 
+________________________________________
+VAIDAI
+AI-Powered Healthcare Recommendation Platform
+A healthcare intelligence system that analyzes symptoms and contextual patient information to intelligently recommend medical specialists and conversational assistance.
+CORE_CAPABILITIES
+•	AI specialist recommendation engine 
+•	Conversational medical workflows 
+•	Voice-assisted interactions 
+•	Context-aware healthcare analysis 
+TECH_ARCHITECTURE
+•	Next.js 
+•	React 
+•	TypeScript 
+•	Gemini API 
+•	TailwindCSS 
+________________________________________
+SENTINATIVE
+AI-Based Mobile Phishing Detection System
+A real-time SMS interception and phishing detection application capable of classifying malicious messages using AI-powered prediction systems.
+CORE_CAPABILITIES
+•	Real-time SMS interception 
+•	AI-powered phishing classification 
+•	Offline SQLite persistence 
+•	Threat notification workflows 
+TECH_ARCHITECTURE
+•	React Native 
+•	Kotlin 
+•	SQLite 
+•	Expo Notifications 
+•	Python Backend 
+________________________________________
+NEXORA
+Intelligent Marketplace Operations Platform
+A scalable operational marketplace platform enabling vendors and administrators to manage inventory, analytics, fulfillment workflows, and AI-assisted operational intelligence.
+CORE_CAPABILITIES
+•	Vendor inventory management 
+•	Operational analytics dashboards 
+•	AI-assisted workflow insights 
+•	Role-based management systems 
+TECH_ARCHITECTURE
+•	Next.js 
+•	PostgreSQL 
+•	Drizzle ORM 
+•	Clerk Auth 
+•	Gemini AI 
+________________________________________
+VIBE MATCHER
+Semantic Fashion Recommendation Engine
+An AI-driven recommendation system that interprets user moods and contextual style queries to generate emotionally aligned fashion recommendations.
+CORE_CAPABILITIES
+•	Semantic vibe interpretation 
+•	Context-aware product ranking 
+•	Embedding-based similarity search 
+•	Multi-modal recommendation scoring 
+TECH_ARCHITECTURE
+•	Python 
+•	Embeddings 
+•	Cosine Similarity 
+•	JSON Processing 
+•	Semantic Search 
+________________________________________
+WHATSAPP GPT BOT
+Conversational AI Messaging Assistant
+An AI-powered WhatsApp chatbot capable of intelligent conversations, voice response generation, and resilient fallback-based conversational workflows.
+CORE_CAPABILITIES
+•	AI-powered WhatsApp conversations 
+•	GPT + Gemini fallback systems 
+•	Text-to-speech voice replies 
+•	Asynchronous messaging workflows 
+TECH_ARCHITECTURE
+•	Flask 
+•	Twilio API 
+•	Gemini API 
+•	OpenRouter API 
+•	gTTS 
+________________________________________
+COMMSPAMM
+AI-Based Spam & Toxicity Detection Engine
+An NLP moderation system capable of detecting spam, vulgarity, and abusive language using classical ML pipelines enhanced with AI-assisted explanations.
+CORE_CAPABILITIES
+•	Spam classification engine 
+•	Vulgarity detection workflows 
+•	AI-assisted moderation explanations 
+•	Synthetic data augmentation 
+TECH_ARCHITECTURE
+•	Python 
+•	Scikit-learn 
+•	TF-IDF 
+•	Gemini API 
+•	Pandas 
+________________________________________
+CARDIACM
+AI-Assisted Heart Risk Prediction System
+A healthcare ML system that predicts heart disease risk using clinical indicators and generates understandable AI-powered health explanations.
+CORE_CAPABILITIES
+•	Heart disease prediction 
+•	Confidence-based analysis 
+•	AI-generated health insights 
+•	Interactive health assessment 
+TECH_ARCHITECTURE
+•	Python 
+•	Logistic Regression 
+•	Scikit-learn 
+•	Gemini API 
+•	Pandas 
+________________________________________
+GLUCOGUARD AI
+Intelligent Diabetes Risk Advisor
+A machine learning healthcare assistant that predicts diabetes risk and generates personalized AI-powered lifestyle recommendations.
+CORE_CAPABILITIES
+•	Diabetes risk prediction 
+•	Personalized health recommendations 
+•	Random Forest classification 
+•	AI-generated wellness guidance 
+TECH_ARCHITECTURE
+•	Python 
+•	Random Forest 
+•	Scikit-learn 
+•	Gemini API 
+•	NumPy 
+________________________________________
+CINEMIND
+AI-Powered Movie Discovery Companion
+A semantic recommendation and planning system that intelligently suggests movies and generates personalized viewing experiences through AI-assisted planning.
+CORE_CAPABILITIES
+•	Semantic movie recommendations 
+•	AI-generated watch planning 
+•	Persistent watch history 
+•	Intelligent preference analysis 
+TECH_ARCHITECTURE
+•	Flask 
+•	Scikit-learn 
+•	SQLite 
+•	Gemini API 
+•	TailwindCSS 
+________________________________________
+LEGAL
+Privacy-First Legal Intelligence Engine
+A local AI-powered legal analysis platform designed for secure contract classification, risk analysis, summarization, and legal Q&A workflows.
+CORE_CAPABILITIES
+•	Contract summarization 
+•	Clause classification engine 
+•	Local LLM legal analysis 
+•	Privacy-first offline inference 
+TECH_ARCHITECTURE
+•	FastAPI 
+•	Streamlit 
+•	LM Studio 
+•	Mistral-7B 
+•	Python 
+________________________________________
+SARKASAMAI
+AI-Based Sarcasm Detection System
+A supervised NLP classification system capable of detecting sarcasm in text and generating contextual explanations for predictions.
+CORE_CAPABILITIES
+•	Sarcasm classification 
+•	Context-aware NLP analysis 
+•	AI-generated reasoning 
+•	Conversational sarcasm detection 
+TECH_ARCHITECTURE
+•	Python 
+•	Scikit-learn 
+•	Naive Bayes 
+•	Pandas 
+•	Gemini API 
+________________________________________
+DIGITREC
+Handwritten Digit Recognition Engine
+A neural network-based computer vision system trained on MNIST to classify handwritten digits with deep learning workflows.
+CORE_CAPABILITIES
+•	MNIST digit classification 
+•	Neural network training 
+•	Image prediction workflows 
+•	Deep learning experimentation 
+TECH_ARCHITECTURE
+•	Python 
+•	TensorFlow 
+•	Keras 
+•	Jupyter Notebook 
+•	NumPy 
+________________________________________
+LANGDETECT
+NLP-Based Language Detection System
+A machine learning text classification system capable of predicting the language of user-provided text through supervised NLP pipelines.
+CORE_CAPABILITIES
+•	Language classification 
+•	NLP preprocessing workflows 
+•	Confusion matrix evaluation 
+•	Real-time text prediction 
+TECH_ARCHITECTURE
+•	Python 
+•	Scikit-learn 
+•	CountVectorizer 
+•	Pandas 
+•	NumPy 
+
