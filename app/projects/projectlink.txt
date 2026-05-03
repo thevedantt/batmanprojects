@@ -4,11 +4,13 @@ fintetunned:https://github.com/thevedantt/GustoGo-BOT.git
 
 PULSEPOST
 https://github.com/thevedantt/PulsePost.git
+https://youtu.be/9o_5vF3qA3E
 
 RAG-AGENT
 https://github.com/thevedantt/RAG-AGENT.git
 
 NEUROPET
+https://youtu.be/ATwll17YkZM
 https://github.com/thevedantt/neuropet.git
 
 VAIDAI
@@ -20,12 +22,14 @@ https://github.com/thevedantt/sentinative.git
 
 NEXORA
 https://github.com/thevedantt/NEXORA.git
+https://youtu.be/AeTyRHMip28
 
 VIBE MATCHER
 https://github.com/thevedantt/VibeMatcher-Nexora-AI.git
 
 WHATSAPP GPT BOT
 https://github.com/thevedantt/WHATSAPPBOT.git
+https://youtu.be/aexS7xPmZQo
 
 COMMSPAMM
 https://github.com/thevedantt/CommSpamm.git
@@ -40,6 +44,7 @@ CINEMIND
 https://github.com/thevedantt/CineMind.git
 
 ExaLearn
+https://youtu.be/sVF_HvF3Hrs
 https://github.com/thevedantt/ExaLearn.git
 
 SARKASAMAI
